@@ -16,6 +16,10 @@ Easily convert to chrome extension:
 
 https://github.com/mozilla/webextension-polyfill
 
+Firefox extension developer: 
+
+https://extensionworkshop.com/documentation/develop/
+
 --------------- Features ---------------
 
 (1) Calculate Tab Age - Get how long the tab has been open
