@@ -16,6 +16,9 @@ List of project's features:
 
 (2) Put tab age at start of title
 
+
+javascript:alert(new Date(performance.timing.navigationStart).toString())
+
 (3) Options Menu for users: Favicon v Title
 
 Description of (1): On opening of tab, a timestamp is saved (where?). Every 24 hours, the tab is incremented by 1.
