@@ -23,6 +23,7 @@ List of project's features:
 (1) Calculate Tab Age - Get how long the tab has been open
 - When reopened in 5 minutes
 - After an unintended shutdown
+
 (2) Put tab age at start of title
 (3) Options Menu for users: Favicon v Title
 
