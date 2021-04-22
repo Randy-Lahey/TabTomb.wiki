@@ -12,6 +12,10 @@ Build a FireFox Extension in Less Than 5 Minutes:
 
 https://www.youtube.com/watch?v=Q3AQ5D2QFwc
 
+Easily convert to chrome extension:
+
+https://github.com/mozilla/webextension-polyfill
+
 --------------- Features ---------------
 
 (1) Calculate Tab Age - Get how long the tab has been open
