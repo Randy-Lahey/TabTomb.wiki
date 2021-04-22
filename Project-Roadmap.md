@@ -19,6 +19,7 @@ List of project's features:
     Hold onto time variable assigned to tab for 5 minutes after it is closed so you can reopen the tab and not have the timer be reset
 
 --------------- Features ---------------
+
 (1) Calculate Tab Age - Get how long the tab has been open
 - When reopened in 5 minutes
 - After an unintended shutdown
