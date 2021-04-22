@@ -25,6 +25,6 @@ javascript:alert(new Date(performance.timing.navigationStart).toString())
 
 javascript:var d = new Date().getTime() - performance.timing.navigationStart; alert(Math.floor(d/(24*60*60*1000))+" days, "+new Date(d).toISOString().substr(11,8))
 
-(3) Options Menu for users: Favicon v Title
+(3) STRETCH - Options Menu for users: Favicon v Title
 
 Description of (1): On opening of tab, a timestamp is saved (where?). Every 24 hours, the tab is incremented by 1.
