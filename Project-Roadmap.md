@@ -8,6 +8,10 @@ List of project's features:
     changing favicons to number of days with option to display that number in title of tab instead (maybe make this 2nd option the default)
     Hold onto time variable assigned to tab for 5 minutes after it is closed so you can reopen the tab and not have the timer be reset
 
+Build a FireFox Extension in Less Than 5 Minutes
+
+https://www.youtube.com/watch?v=Q3AQ5D2QFwc
+
 --------------- Features ---------------
 
 (1) Calculate Tab Age - Get how long the tab has been open
